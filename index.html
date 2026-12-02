@@ -40,13 +40,23 @@
         );
         margin-top: 0;
         overflow: scroll;
+        min-height: 100vh;
+        background-repeat: no-repeat;
       }
+      /* Reserve each image's space before it downloads, so the page (and the
+         sky gradient, which stretches over the whole page) is full height
+         from the start instead of growing as the big GIFs arrive. */
       img {
         display: block;
         margin: auto;
         line-height: 0;
-        width: auto;
+        width: 100%;
+        height: auto;
         max-width: 60%;
+        aspect-ratio: 1080 / 600;
+      }
+      #Roof {
+        aspect-ratio: 1080 / 352;
       }
       ::scrollbar {
         display: none;
