@@ -5,4 +5,4 @@ window.$ = $;
 window.jQuery = $;
 
 import "./src/style.scss"; // compiles your Sass
-import "./script.js"; // uses the global $ as before
+import "./script.js"; // imports jQuery itself: ES imports run before this file's own code, so window.$ isn't set yet

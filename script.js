@@ -1,3 +1,5 @@
+import $ from "jquery";
+
 $('document').ready(function() {
   
       if(window.matchMedia("(max-width: 767px)").matches){
